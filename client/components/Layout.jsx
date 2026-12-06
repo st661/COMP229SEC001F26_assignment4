@@ -72,42 +72,44 @@ export default function Layout() {
                     </Link><div className="bar" />
                     <li><Link to="/users">
                         <Button sx={{ color: isActive(location, "/users") }}>
-                            <img src="./dist/images/WolfLogo.png" />Users
+                            {/* <img src="./dist/images/WolfLogo.png" />Users */}
+                            <img src="/images/WolfLogo.png" />Users
                         </Button>
                     </Link></li><div className="bar" />
                     <li>
                         <Link to="/about">
                             <Button sx={{ color: isActive(location, "/about") }}>
-                                <img src="./dist/images/WolfLogo.png" />About Me
+                                <img src="/images/WolfLogo.png" />About Me
                             </Button>
                         </Link>
                     </li><div className="bar" />
                     <li>
                         <Link to="/projects/all">
                             <Button sx={{ color: isActive(location, "/project") }}>
-                                <img src="./dist/images/WolfLogo.png" />Projects
+                            <img src="/images/WolfLogo.png" />Projects
+                                {/* <img src="./dist/images/WolfLogo.png" />Projects */}
                             </Button>
                         </Link>
                     </li><div className="bar" />
                     <li>
                          {/* style={{ textDecoration: "none" }} */}
                         <Link to="/qualifications/all">
-                            <Button sx={{ color: isActive(location, "/qualifications/all") }}>
-                                <img src="./dist/images/WolfLogo.png" />Education
+                            <Button sx={{ color: isActive(location, "/qualifications") }}>
+                                <img src="/images/WolfLogo.png" />Education
                             </Button>
                         </Link>
                     </li><div className="bar" />
                     <li>
                         <Link to="/services/all">
                             <Button sx={{ color: isActive(location, "/service") }}>
-                                <img src="./dist/images/WolfLogo.png" />Services
+                                <img src="/images/WolfLogo.png" />Services
                             </Button>
                         </Link>
                     </li><div className="bar" />
                     <li>
                         <Link to="/contact">
                             <Button sx={{ color: isActive(location, "/contact") }}>
-                                <img src="./dist/images/WolfLogo.png" />Contact Me
+                                <img src="/images/WolfLogo.png" />Contact Me
                             </Button>
                         </Link></li>
                 </ul>
